@@ -1,0 +1,34 @@
+,Position,University_Name,Location,Established_Year,Total_Students,Number_of_Campuses,Programs_Offered,University_Type,Total_Faculty,Campus_Area_Acres
+0,1,University of Oxford,"Cambridge, Switzerland",1250,19628,3,427,Public,5843,6167
+2,3,University of Michigan,"Cambridge, China",1203,51925,11,409,Private,2105,3779
+4,5,University of Cambridge,"London, Switzerland",1104,11078,7,99,Private,7242,2917
+7,8,Imperial College London,"Ann Arbor, Switzerland",1081,20256,14,101,Private,2577,3814
+9,10,California Institute of Technology,"Beijing, UK",1167,35294,7,188,Public,5908,2756
+11,12,University of Edinburgh,"Philadelphia, Switzerland",1217,47954,8,252,Private,1470,2269
+13,14,Cornell University,"Zurich, UK",1141,38392,8,96,Public,7354,998
+15,16,University of Michigan,"Princeton, China",1257,41256,14,55,Public,5884,7348
+20,21,UCL,"London, USA",1246,42182,2,93,Private,6984,666
+21,22,Columbia University,"Ann Arbor, UK",1131,48237,8,331,Public,2471,4422
+26,27,University of Chicago,"New York, Singapore",1219,40339,3,420,Private,2290,6527
+27,28,Tsinghua University,"Ann Arbor, Singapore",1194,11181,2,387,Private,3202,3569
+29,30,National University of Singapore,"Ann Arbor, USA",1254,17556,4,324,Private,1448,3556
+30,31,California Institute of Technology,"Singapore, Singapore",1255,9940,8,463,Public,714,5442
+38,39,ETH Zurich,"New York, Switzerland",1244,22407,7,117,Private,4045,2690
+44,45,University of Chicago,"Beijing, Singapore",1257,8329,2,374,Private,7094,2366
+47,48,Princeton University,"Edinburgh, China",1151,33166,3,71,Private,3287,7464
+60,61,Massachusetts Institute of Technology,"Singapore, Switzerland",1215,33173,13,346,Private,4109,3719
+63,64,Imperial College London,"Ann Arbor, UK",1150,6600,1,175,Private,5307,7061
+70,71,Harvard University,"Philadelphia, Switzerland",1240,22807,6,213,Public,1433,1335
+72,73,Yale University,"Chicago, USA",1211,59584,7,249,Public,7318,7314
+73,74,University of Edinburgh,"Chicago, Singapore",1006,28052,5,435,Private,7291,7404
+77,78,University of Pennsylvania,"Oxford, Singapore",1186,8295,5,244,Private,2033,3824
+78,79,National University of Singapore,"Zurich, Singapore",1284,54283,14,265,Private,7139,770
+79,80,Tsinghua University,"Cambridge, China",1053,27935,4,382,Public,6699,7942
+84,85,Harvard University,"Edinburgh, UK",1104,50691,13,204,Public,6822,4736
+90,91,National University of Singapore,"Oxford, Singapore",1217,28253,13,182,Private,2590,7311
+93,94,Massachusetts Institute of Technology,"Stanford, Switzerland",1226,31502,12,174,Private,5739,4864
+95,96,Yale University,"Singapore, Switzerland",1257,20108,2,419,Public,2884,1079
+96,97,Columbia University,"Ann Arbor, UK",1196,19180,12,297,Private,6235,4929
+97,98,Peking University,"Edinburgh, Switzerland",1102,59567,4,201,Public,3256,1569
+98,99,UCL,"Cambridge, China",1129,22977,1,77,Private,6013,7833
+99,100,University of Cambridge,"New York, Singapore",1105,5803,10,195,Private,4221,3708
